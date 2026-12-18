@@ -1,6 +1,6 @@
 # TC_03_SQL — David Saiz — Productos
 
-Entrega del ejercicio **TC_03_SQL**. Tiene dos partes independientes: una investigación SQL sobre SQLite (SQL Murder Mystery) y el modelo relacional en tercera forma normal de **Adixon Productos**, creado y cargado en BigQuery.
+Entrega del ejercicio **TC_03_SQL**. Tiene dos partes independientes: una investigación SQL sobre SQLite (SQL Murder Mystery) y el modelo relacional en tercera forma normal creado y cargado en BigQuery.
 
 ## Parte I — SQL Murder Mystery
 
